@@ -32,5 +32,5 @@ public class StackQueueOperation {
         obj.stackMethod(sc); 
         obj.queueMethod(sc);
         sc.close();
-    }
+    } 
 }
