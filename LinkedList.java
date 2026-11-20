@@ -38,7 +38,7 @@ public class LinkedList {
             temp = temp.next;
         }
 
-        System.out.println("NULL");
+        System.out.println("NULL"); 
     }
 
     public static void main(String[] args) {
