@@ -22,6 +22,6 @@ public class AverageDisplay {
     public static void main(String[] args) {
         AverageCalculator obj = new AverageCalculator();
         obj.inputValues();
-        obj.calculateAverage();
+        obj.calculateAverage(); 
     }
 }
